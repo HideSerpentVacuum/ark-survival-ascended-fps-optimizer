@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hideserpentvacuum.github.io/ark-survival-ascended-fps-optimizer/sitemap.xml
